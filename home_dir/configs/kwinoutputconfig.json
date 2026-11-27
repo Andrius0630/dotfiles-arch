@@ -13,7 +13,7 @@
                 ],
                 "autoRotation": "InTabletMode",
                 "automaticBrightness": false,
-                "brightness": 0,
+                "brightness": 0.8,
                 "colorPowerTradeoff": "PreferEfficiency",
                 "colorProfileSource": "sRGB",
                 "connectorName": "eDP-1",
@@ -78,7 +78,6 @@
                 "hdrIccProfilePath": "",
                 "highDynamicRange": false,
                 "iccProfilePath": "",
-                "maxBitsPerColor": 0,
                 "mode": {
                     "cvt": {
                         "clock": 170000,
@@ -171,7 +170,7 @@
                 ],
                 "autoRotation": "InTabletMode",
                 "automaticBrightness": false,
-                "brightness": 1,
+                "brightness": 0.64,
                 "colorPowerTradeoff": "PreferEfficiency",
                 "colorProfileSource": "sRGB",
                 "connectorName": "HDMI-A-1",
@@ -184,10 +183,21 @@
                 "highDynamicRange": false,
                 "iccProfilePath": "",
                 "mode": {
-                    "flags": 0,
-                    "height": 1080,
-                    "refreshRate": 60000,
-                    "width": 1920
+                    "cvt": {
+                        "clock": 148500,
+                        "flags": 5,
+                        "hdisplay": 1920,
+                        "hskew": 0,
+                        "hsyncEnd": 2052,
+                        "hsyncStart": 2008,
+                        "htotal": 2200,
+                        "vdisplay": 1080,
+                        "vscan": 0,
+                        "vsyncEnd": 1089,
+                        "vsyncStart": 1084,
+                        "vtotal": 1125
+                    },
+                    "flags": 0
                 },
                 "overscan": 0,
                 "rgbRange": "Automatic",
@@ -735,7 +745,7 @@
                             "y": 0
                         },
                         "priority": 2,
-                        "replicationSource": "0f352b0a-3a53-4d41-b3fd-aa32e90815e1"
+                        "replicationSource": ""
                     }
                 ]
             },

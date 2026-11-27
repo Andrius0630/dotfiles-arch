@@ -6,26 +6,26 @@ SideBarPage=operations
 MenuBar=Disabled
 
 [Recent Files]
-File1[$e]=$HOME/Downloads/Telegram Desktop/10_DataStr_Trie.pdf
-File10[$e]=$HOME/Pictures/Ambermist2026/systems-interconnectivity.png
-File2[$e]=$HOME/Downloads/Telegram Desktop/11_DataStr_Graph.pdf
-File3[$e]=$HOME/Desktop/2026-07-31_18-48.png
-File4[$e]=$HOME/Desktop/2026-08-20_22-19.png
-File5[$e]=$HOME/Tmp/chaining_branching_architecture.svg
-File6[$e]=$HOME/Pictures/Screenshot_20260825_204931.png
-File7[$e]=$HOME/Pictures/Screenshot_20260826_112900.png
-File8[$e]=$HOME/vu/tinklai/Setting up a Small Network_files/building_PBb7.gif
-File9[$e]=$HOME/Pictures/Ambermist2026/IMG_7579.jpg
-Name1[$e]=10_DataStr_Trie.pdf
-Name10[$e]=systems-interconnectivity.png
-Name2[$e]=11_DataStr_Graph.pdf
-Name3[$e]=2026-07-31_18-48.png
-Name4[$e]=2026-08-20_22-19.png
-Name5[$e]=chaining_branching_architecture.svg
-Name6[$e]=Screenshot_20260825_204931.png
-Name7[$e]=Screenshot_20260826_112900.png
-Name8[$e]=building_PBb7.gif
-Name9[$e]=IMG_7579.jpg
+File1[$e]=$HOME/Desktop/2026-07-31_18-48.png
+File10[$e]=$HOME/vu/tinklai/packet-tracer-projects/Network Project for Teaching and Testing College_files/mtk_en_2_DygZ.gif
+File2[$e]=$HOME/Desktop/2026-08-20_22-19.png
+File3[$e]=$HOME/Tmp/chaining_branching_architecture.svg
+File4[$e]=$HOME/Pictures/Screenshot_20260825_204931.png
+File5[$e]=$HOME/Pictures/Screenshot_20260826_112900.png
+File6[$e]=$HOME/vu/tinklai/Setting up a Small Network_files/building_PBb7.gif
+File7[$e]=$HOME/Pictures/Ambermist2026/IMG_7579.jpg
+File8[$e]=$HOME/Pictures/Ambermist2026/systems-interconnectivity.png
+File9[$e]=$HOME/vu/tinklai/packet-tracer-projects/Network Project for Teaching and Testing College_files/mtk_en_1_DygZ.gif
+Name1[$e]=2026-07-31_18-48.png
+Name10[$e]=mtk_en_2_DygZ.gif
+Name2[$e]=2026-08-20_22-19.png
+Name3[$e]=chaining_branching_architecture.svg
+Name4[$e]=Screenshot_20260825_204931.png
+Name5[$e]=Screenshot_20260826_112900.png
+Name6[$e]=building_PBb7.gif
+Name7[$e]=IMG_7579.jpg
+Name8[$e]=systems-interconnectivity.png
+Name9[$e]=mtk_en_1_DygZ.gif
 
 [SideBar]
 InformationSplitterSizes=220,255
